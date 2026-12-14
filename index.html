@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pizzaria Konoha em Iracemápolis | Cardápio Online e Delivery</title>
+<meta name="description" content="Peça pizza em Iracemápolis pelo cardápio online da Pizzaria Konoha: borda de catupiry ou cheddar grátis nas salgadas, promoção segunda e quinta por R$ 39,90 e pedido direto no WhatsApp.">
+<meta name="theme-color" content="#120d0a">
+<meta property="og:title" content="Pizzaria Konoha — Cardápio Online em Iracemápolis">
+<meta property="og:description" content="Monte seu pedido em segundos e envie pelo WhatsApp. Borda grátis nas salgadas.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1200&q=70&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍕</text></svg>">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Pizzaria Konoha","servesCuisine":"Pizza","priceRange":"R$ 39,90–R$ 64,90","telephone":"+55-19-99604-2597","address":{"@type":"PostalAddress","addressLocality":"Iracemápolis","addressRegion":"SP","addressCountry":"BR"},"openingHours":"Mo-Su 18:00-23:00","acceptsReservations":"False"}
+</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{--bg:#120d0a;--card:#1e1712;--card2:#2a2019;--txt:#fff7ec;--mut:#c9b8a6;--amb:#f6a91b;--org:#ff6b35;--grn:#25d366;--red:#e63946;--rad:20px}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt);padding-bottom:96px}
+img{display:block;max-width:100%}
+button{font:inherit;cursor:pointer;border:0}
+input,select,textarea{font:inherit}
+:focus-visible{outline:3px solid var(--amb);outline-offset:2px}
+/* header */
+.top{position:sticky;top:0;z-index:40;background:rgba(18,13,10,.92);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff14}
+.top-in{max-width:1100px;margin:auto;display:flex;align-items:center;gap:12px;padding:10px 16px}
+.logo{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--amb),var(--org));display:grid;place-items:center;font-size:26px;flex:none}
+.top h1{font-size:19px;line-height:1.1}
+.top small{color:var(--mut);font-size:12.5px}
+.status{margin-left:auto;text-align:right;font-size:12.5px;font-weight:700}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--grn);margin-right:5px;box-shadow:0 0 0 4px #25d3662b}
+.dot.off{background:var(--red);box-shadow:0 0 0 4px #e639462b}
+.status small{display:block;color:var(--mut);font-weight:400}
+/* hero */
+.hero{max-width:1100px;margin:auto;padding:16px}
+.hero-card{position:relative;border-radius:26px;overflow:hidden;min-height:250px;display:flex;align-items:flex-end}
+.hero-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0003,#000d 78%)}
+.hero-txt{position:relative;z-index:1;padding:22px}
+.hero-txt h2{font-size:clamp(28px,7vw,44px);line-height:1.05;max-width:560px}
+.hero-txt h2 em{color:var(--amb);font-style:normal}
+.hero-txt p{color:#ffe9cf;margin:8px 0 14px;max-width:520px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{background:#ffffff1f;border:1px solid #ffffff33;backdrop-filter:blur(8px);padding:7px 12px;border-radius:999px;font-size:13px;font-weight:600}
+.promo{max-width:1100px;margin:0 auto;padding:0 16px}
+.promo-in{background:linear-gradient(90deg,#7c2d12,#b45309);border:1px solid #f6a91b66;border-radius:18px;padding:14px 16px;display:flex;gap:12px;align-items:center}
+.promo b{color:#ffd98a}
+.promo .price{margin-left:auto;text-align:right;flex:none}
+.promo .price s{color:#ffffff99;font-size:13px;display:block}
+.promo .price strong{font-size:22px;color:#fff}
+/* busca + categorias */
+.tools{position:sticky;top:67px;z-index:30;background:rgba(18,13,10,.94);backdrop-filter:blur(14px);padding:10px 0 8px;border-bottom:1px solid #ffffff10}
+.tools-in{max-width:1100px;margin:auto;padding:0 16px}
+.search{display:flex;align-items:center;gap:9px;background:var(--card2);border:1px solid #ffffff1a;border-radius:14px;padding:12px 14px}
+.search input{background:none;border:0;color:var(--txt);width:100%;font-size:16px}
+.search input::placeholder{color:var(--mut)}
+.cats{display:flex;gap:8px;overflow-x:auto;padding:10px 2px 2px;scrollbar-width:none}
+.cats::-webkit-scrollbar{display:none}
+.cat{flex:none;background:var(--card2);color:var(--txt);padding:9px 16px;border-radius:999px;font-weight:700;font-size:14px;border:1px solid #ffffff14}
+.cat.on{background:var(--amb);color:#241505;border-color:var(--amb)}
+/* menu */
+main{max-width:1100px;margin:auto;padding:8px 16px 24px}
+.sec{padding-top:22px;scroll-margin-top:170px}
+.sec h3{font-size:22px;display:flex;align-items:center;gap:9px}
+.sec .sub{color:var(--mut);font-size:13.5px;margin:3px 0 13px}
+.grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1020px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.item{background:var(--card);border:1px solid #ffffff10;border-radius:var(--rad);overflow:hidden;display:flex;text-align:left;color:var(--txt);width:100%;transition:transform .15s,border-color .15s}
+.item:active{transform:scale(.985)}
+.item:hover{border-color:#f6a91b55}
+.item img{width:118px;min-height:128px;object-fit:cover;flex:none}
+.item-b{padding:13px 14px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.item h4{font-size:16.5px;line-height:1.2}
+.item p{color:var(--mut);font-size:13px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.badges{display:flex;gap:6px;flex-wrap:wrap}
+.badge{font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px;background:#f6a91b22;color:#ffd98a}
+.badge.veg{background:#25d36622;color:#8ff0b3}
+.badge.hot{background:#e6394626;color:#ff9aa5}
+.item-f{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding-top:6px}
+.from{color:var(--mut);font-size:11.5px;display:block}
+.price-i{font-size:18px;font-weight:800;color:var(--amb)}
+.plus{width:36px;height:36px;border-radius:12px;background:var(--amb);color:#241505;font-size:22px;font-weight:800;display:grid;place-items:center;flex:none}
+.empty{display:none;text-align:center;color:var(--mut);padding:44px 16px;font-size:16px}
+/* info / depoimentos */
+.info{display:grid;gap:12px;margin-top:28px}
+@media(min-width:700px){.info{grid-template-columns:repeat(3,1fr)}}
+.info-card{background:var(--card);border:1px solid #ffffff10;border-radius:var(--rad);padding:18px}
+.info-card h4{margin-bottom:7px;font-size:16px}
+.info-card p,.info-card li{color:var(--mut);font-size:14px;line-height:1.55}
+.info-card ul{list-style:none}
+.reviews{margin-top:28px}
+.rev-grid{display:grid;gap:12px;margin-top:13px}
+@media(min-width:700px){.rev-grid{grid-template-columns:repeat(3,1fr)}}
+.rev{background:var(--card);border:1px solid #ffffff10;border-radius:var(--rad);padding:18px}
+.stars{color:var(--amb);letter-spacing:2px}
+.rev p{color:#f3e7d7;font-size:14.5px;line-height:1.55;margin:8px 0}
+.rev small{color:var(--mut)}
+footer{max-width:1100px;margin:auto;padding:26px 16px 10px;color:var(--mut);font-size:13px;line-height:1.7;text-align:center}
+footer a{color:var(--amb)}
+/* barra carrinho */
+.cartbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;max-width:640px;margin:auto;background:var(--grn);color:#062b16;border-radius:18px;padding:16px 18px;display:none;align-items:center;gap:12px;font-weight:800;font-size:16px;box-shadow:0 14px 34px #000a;width:calc(100% - 24px)}
+.cartbar.show{display:flex}
+.cartbar .n{background:#062b16;color:#fff;border-radius:999px;min-width:28px;height:28px;display:grid;place-items:center;padding:0 7px}
+.cartbar .tot{margin-left:auto}
+/* sheets */
+.overlay{position:fixed;inset:0;background:#000b;z-index:60;display:none;align-items:flex-end;justify-content:center}
+.overlay.open{display:flex}
+.sheet{background:#1c1510;width:100%;max-width:620px;max-height:92dvh;overflow-y:auto;border-radius:26px 26px 0 0;padding-bottom:calc(18px + env(safe-area-inset-bottom));animation:up .25s ease}
+@keyframes up{from{transform:translateY(40px);opacity:.4}}
+.sheet img.cover{width:100%;height:210px;object-fit:cover}
+.sheet-b{padding:18px}
+.sheet h3{font-size:23px}
+.sheet .desc{color:var(--mut);margin:5px 0 4px;line-height:1.5;font-size:14.5px}
+.opt-t{font-weight:800;margin:18px 0 9px;font-size:15px}
+.opt-t small{color:var(--mut);font-weight:400}
+.opts{display:grid;gap:8px}
+.opts.cols{grid-template-columns:repeat(3,1fr)}
+.opt{background:var(--card2);border:2px solid #ffffff14;color:var(--txt);border-radius:14px;padding:12px;text-align:left;font-weight:700;font-size:14.5px}
+.opt small{display:block;color:var(--mut);font-weight:400;font-size:12.5px;margin-top:2px}
+.opt.on{border-color:var(--amb);background:#f6a91b1c}
+.qtyrow{display:flex;align-items:center;gap:14px;margin-top:18px}
+.qty{display:flex;align-items:center;gap:4px;background:var(--card2);border-radius:14px;padding:5px}
+.qty button{width:40px;height:40px;border-radius:11px;background:#ffffff12;color:var(--txt);font-size:21px;font-weight:800}
+.qty b{min-width:34px;text-align:center;font-size:17px}
+.cta{flex:1;background:var(--amb);color:#241505;border-radius:15px;padding:15px;font-weight:800;font-size:16px}
+.cta.grn{background:var(--grn);color:#062b16}
+.close{position:sticky;top:12px;float:right;margin:12px 12px -52px 0;width:40px;height:40px;border-radius:50%;background:#000c;color:#fff;font-size:19px;z-index:2}
+textarea.obs{width:100%;background:var(--card2);border:1px solid #ffffff1a;border-radius:14px;color:var(--txt);padding:12px;resize:vertical;min-height:52px}
+/* carrinho */
+.cart-item{display:flex;gap:11px;padding:13px 0;border-bottom:1px solid #ffffff10}
+.cart-item img{width:58px;height:58px;border-radius:13px;object-fit:cover;flex:none}
+.cart-item h5{font-size:15px}
+.cart-item small{color:var(--mut);display:block;line-height:1.45;font-size:12.5px}
+.cart-item .right{margin-left:auto;text-align:right;flex:none}
+.cart-item .right b{color:var(--amb)}
+.mini-qty{display:inline-flex;align-items:center;gap:8px;margin-top:6px;background:var(--card2);border-radius:10px;padding:3px 6px}
+.mini-qty button{background:none;color:var(--txt);font-size:17px;font-weight:800;width:24px}
+.field{margin-top:13px}
+.field label{font-size:13.5px;font-weight:700;display:block;margin-bottom:6px}
+.field input,.field select{width:100%;background:var(--card2);border:1px solid #ffffff1a;border-radius:13px;color:var(--txt);padding:13px;font-size:16px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg button{background:var(--card2);border:2px solid #ffffff14;color:var(--txt);border-radius:14px;padding:13px;font-weight:800}
+.seg button.on{border-color:var(--amb);background:#f6a91b1c}
+.totals{margin-top:17px;background:var(--card2);border-radius:16px;padding:15px;display:grid;gap:7px;font-size:14.5px}
+.totals div{display:flex;justify-content:space-between;color:var(--mut)}
+.totals .grand{color:var(--txt);font-size:19px;font-weight:800;border-top:1px solid #ffffff1a;padding-top:9px}
+.totals .grand b{color:var(--amb)}
+.note{background:#f6a91b17;border:1px solid #f6a91b44;border-radius:13px;padding:11px 13px;font-size:13px;color:#ffe2ae;margin-top:13px;line-height:1.5}
+.wa{width:100%;margin-top:15px;background:var(--grn);color:#062b16;border-radius:16px;padding:17px;font-weight:800;font-size:17px}
+.toast{position:fixed;left:50%;bottom:104px;transform:translateX(-50%) translateY(20px);background:#fff;color:#1c1510;padding:12px 18px;border-radius:999px;font-weight:700;z-index:80;opacity:0;pointer-events:none;transition:.25s;box-shadow:0 12px 30px #0009;max-width:92vw;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%)}
+@media(min-width:700px){.overlay{align-items:center;padding:20px}.sheet{border-radius:26px}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="top-in">
+  <div class="logo" aria-hidden="true">🍕</div>
+  <div><h1>Pizzaria Konoha</h1><small>Delivery em Iracemápolis · SP</small></div>
+  <div class="status"><span class="dot" id="dot"></span><span id="statusTxt">Aberto agora</span><small id="statusSub">18h às 23h · 40–60 min</small></div>
+</div></header>
+
+<section class="hero"><div class="hero-card">
+  <img src="img/photo-1513104890138-7c749659a591.jpg" alt="Pizza artesanal saindo do forno com queijo derretido" fetchpriority="high">
+  <div class="hero-txt">
+    <h2>Sua pizza favorita, <em>sem fila no WhatsApp.</em></h2>
+    <p>Monte o pedido aqui em segundos e envie pronto. A gente confirma e manda pra sua casa.</p>
+    <div class="chips"><span class="chip">🧀 Borda grátis nas salgadas</span><span class="chip">🛵 Taxa fixa R$ 5,00</span><span class="chip">💳 Pix, cartão ou dinheiro</span></div>
+  </div>
+</div></section>
+
+<section class="promo"><div class="promo-in">
+  <div style="font-size:30px">🔥</div>
+  <div><b>Promoção segunda e quinta</b><br><small style="color:#ffe9cf">Sabores selecionados no tamanho Grande (8 pedaços). Preço aplicado automaticamente no carrinho.</small></div>
+  <div class="price"><s>de R$ 54,90</s><strong>R$ 39,90</strong></div>
+</div></section>
+
+<div class="tools"><div class="tools-in">
+  <label class="search">🔎<input id="search" type="search" placeholder="Buscar sabor, ingrediente…" aria-label="Buscar no cardápio"></label>
+  <nav class="cats" id="cats" aria-label="Categorias"></nav>
+</div></div>
+
+<main id="menu"></main>
+<p class="empty" id="empty">Nenhum item encontrado 😕<br><small>Tente outro sabor ou ingrediente.</small></p>
+
+<main style="padding-top:0">
+  <div class="info">
+    <div class="info-card"><h4>🕕 Horário e entrega</h4><ul>
+      <li>Todos os dias, das <b>18h às 23h</b></li>
+      <li>Entrega em <b>40–60 min</b> em Iracemápolis</li>
+      <li>Taxa fixa de <b>R$ 5,00</b> · retirada grátis</li>
+      <li>Pedido mínimo: <b>R$ 25,00</b></li></ul></div>
+    <div class="info-card"><h4>📏 Tamanhos</h4><ul>
+      <li><b>Pequena</b> — 4 pedaços (25 cm)</li>
+      <li><b>Média</b> — 6 pedaços (30 cm)</li>
+      <li><b>Grande</b> — 8 pedaços (35 cm)</li>
+      <li>Borda de catupiry ou cheddar <b>grátis</b> nas salgadas</li></ul></div>
+    <div class="info-card"><h4>💳 Pagamento</h4><ul>
+      <li>Pix (chave enviada na confirmação)</li>
+      <li>Cartão na entrega</li>
+      <li>Dinheiro — informe se precisa de troco</li></ul></div>
+  </div>
+
+  <section class="reviews"><h3 style="font-size:22px">⭐ Quem já pediu</h3>
+    <div class="rev-grid">
+      <div class="rev"><div class="stars">★★★★★</div><p>“Chegou quentinha e a borda de catupiry é de outro nível. Virou a pizza oficial de sexta aqui de casa.”</p><small>Mariana S. · Jardim Carolina</small></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>“Pedi pelo cardápio em menos de um minuto, sem ficar esperando resposta no WhatsApp. Entrega dentro do prazo.”</p><small>Rafael T. · Centro</small></div>
+      <div class="rev"><div class="stars">★★★★☆</div><p>“A promoção de quinta vale muito a pena. Só queria que abrisse no almoço também!”</p><small>Camila R. · Vila Nova</small></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  Pizzaria Konoha · Iracemápolis/SP · WhatsApp (19) 99604-2597<br>
+  Cardápio demonstrativo. Preços e disponibilidade podem mudar sem aviso.<br>
+  <a href="privacidade.html">Política de privacidade</a>
+</footer>
+
+<button class="cartbar" id="cartbar" aria-label="Abrir carrinho">
+  <span class="n" id="cartN">0</span><span>Ver meu pedido</span><span class="tot" id="cartTot">R$ 0,00</span>
+</button>
+
+<!-- detalhe do item -->
+<div class="overlay" id="itemOverlay" role="dialog" aria-modal="true">
+  <div class="sheet">
+    <button class="close" data-close aria-label="Fechar">✕</button>
+    <img class="cover" id="dImg" alt="">
+    <div class="sheet-b">
+      <h3 id="dName"></h3><p class="desc" id="dDesc"></p>
+      <div id="dSizes"></div>
+      <div id="dCrust"></div>
+      <div class="opt-t">Extras <small>(opcional)</small></div>
+      <div class="opts" id="dExtras"></div>
+      <div class="opt-t">Observação</div>
+      <textarea class="obs" id="dObs" placeholder="Ex.: sem cebola, bem assada…"></textarea>
+      <div class="qtyrow">
+        <div class="qty"><button id="qMinus" aria-label="Diminuir">−</button><b id="qVal">1</b><button id="qPlus" aria-label="Aumentar">+</button></div>
+        <button class="cta" id="addBtn">Adicionar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- carrinho / checkout -->
+<div class="overlay" id="cartOverlay" role="dialog" aria-modal="true">
+  <div class="sheet"><div class="sheet-b">
+    <button class="close" data-close aria-label="Fechar" style="position:static;float:right;margin:0">✕</button>
+    <h3>Meu pedido</h3>
+    <div id="cartItems"></div>
+
+    <div class="opt-t">Como você quer receber?</div>
+    <div class="seg" id="modeSeg">
+      <button data-mode="entrega" class="on">🛵 Entrega</button>
+      <button data-mode="retirada">🏠 Retirada</button>
+    </div>
+
+    <div class="field"><label for="fName">Seu nome *</label><input id="fName" autocomplete="name" placeholder="Como te chamamos?"></div>
+    <div class="field" id="addrField"><label for="fAddr">Endereço completo *</label><input id="fAddr" autocomplete="street-address" placeholder="Rua, número, bairro e referência"></div>
+    <div class="field"><label for="fPay">Pagamento</label>
+      <select id="fPay"><option>Pix</option><option>Cartão na entrega</option><option>Dinheiro</option></select></div>
+    <div class="field" id="changeField" style="display:none"><label for="fChange">Troco para quanto?</label><input id="fChange" inputmode="decimal" placeholder="Ex.: 100"></div>
+
+    <div class="totals" id="totals"></div>
+    <div class="note">⚠️ Ao tocar no botão, o WhatsApp abre com o pedido já escrito — é só enviar. <b>Confira itens e total na mensagem</b>: a loja valida tudo antes de confirmar, e qualquer diferença é avisada na conversa.</div>
+    <button class="wa" id="waBtn">Enviar pedido no WhatsApp →</button>
+  </div></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const WA="5519996042597", FEE=5, MIN=25, PROMO_PRICE=39.90;
+const IMG=id=>`img/${id}.jpg`;
+const MENU=[
+{id:"promocoes",icon:"🔥",title:"Promoções seg & qui",sub:"Grande (8 pedaços) por R$ 39,90 nos dias de promoção",items:[
+ {id:"p-calabresa",name:"Chidori Calabresa",desc:"Molho de tomate, muçarela, calabresa fatiada, cebola roxa e orégano.",img:"photo-1565299624946-b28f40a0ae38",prices:[34.9,44.9,54.9],promo:true,badge:"Mais pedida"},
+ {id:"p-frango",name:"Rasengan de Frango c/ Catupiry",desc:"Frango desfiado temperado, catupiry cremoso, milho e muçarela.",img:"photo-1574071318508-1cdbab80d002",prices:[36.9,46.9,56.9],promo:true},
+ {id:"p-brocolis",name:"Byakugan Brócolis",desc:"Brócolis no alho, muçarela, catupiry e parmesão gratinado.",img:"photo-1571407970349-bc81e7e96d47",prices:[34.9,44.9,54.9],promo:true,veg:true},
+ {id:"p-baiana",name:"Akatsuki Baiana",desc:"Calabresa, pimenta calabresa, cebola, ovos e muçarela. Para quem gosta de fogo.",img:"photo-1593560708920-61dd98c46a4e",prices:[35.9,45.9,55.9],promo:true,hot:true},
+]},
+{id:"salgadas",icon:"🍕",title:"Pizzas salgadas",sub:"Borda de catupiry ou cheddar grátis em todas",items:[
+ {id:"s-hokage",name:"Hokage Suprema",desc:"A completa da casa: calabresa, presunto, bacon, frango, milho, ervilha, ovos, cebola, pimentão e muçarela.",img:"photo-1513104890138-7c749659a591",prices:[42.9,54.9,64.9],badge:"Assinatura da casa"},
+ {id:"s-sharingan",name:"Sharingan Quatro Queijos",desc:"Muçarela, catupiry, provolone e parmesão, com toque de orégano.",img:"photo-1548365328-8c6db3220e4c",prices:[39.9,49.9,59.9],veg:true},
+ {id:"s-bacon",name:"Rasengan de Bacon",desc:"Bacon crocante em espiral, muçarela e catupiry.",img:"photo-1604382354936-07c5d9983bd3",prices:[38.9,48.9,58.9]},
+ {id:"s-margherita",name:"Margherita da Vila",desc:"Molho artesanal, muçarela de búfala, tomate e manjericão fresco.",img:"photo-1590947132387-155cc02f3212",prices:[36.9,46.9,56.9],veg:true},
+ {id:"s-portuguesa",name:"Portuguesa",desc:"Presunto, ovos, cebola, ervilha, azeitona e muçarela.",img:"photo-1585238342024-78d387f4a707",prices:[37.9,47.9,57.9]},
+ {id:"s-milho",name:"Milho Verde Cremoso",desc:"Milho, catupiry, muçarela e bacon em cubos.",img:"photo-1628840042765-356cda07504e",prices:[35.9,45.9,55.9]},
+]},
+{id:"doces",icon:"🍫",title:"Pizzas doces",sub:"Sobremesa em forma de pizza",items:[
+ {id:"d-brigadeiro",name:"Brigadeiro",desc:"Chocolate ao leite, granulado e morangos frescos.",img:"photo-1551024506-0bccd828d307",prices:[32.9,42.9,52.9],promo:true},
+ {id:"d-prestigio",name:"Prestígio",desc:"Chocolate com coco ralado e leite condensado.",img:"photo-1574071318508-1cdbab80d002",prices:[32.9,42.9,52.9],promo:true},
+ {id:"d-banana",name:"Banana Nevada",desc:"Banana, canela, açúcar e cobertura de chocolate branco.",img:"photo-1565299624946-b28f40a0ae38",prices:[31.9,41.9,51.9],promo:true},
+]},
+{id:"bebidas",icon:"🥤",title:"Bebidas",sub:"Geladinhas para acompanhar",items:[
+ {id:"b-refri2l",name:"Refrigerante 2L",desc:"Cola, guaraná ou laranja — informe no pedido.",img:"photo-1554866585-cd94860890b7",fixed:14.9},
+ {id:"b-refri-lata",name:"Refrigerante lata 350ml",desc:"Cola, guaraná ou laranja.",img:"photo-1554866585-cd94860890b7",fixed:6.9},
+ {id:"b-suco",name:"Suco natural 500ml",desc:"Laranja, maracujá ou abacaxi com hortelã.",img:"photo-1600271886742-f049cd451bba",fixed:12.9},
+ {id:"b-agua",name:"Água mineral 500ml",desc:"Com ou sem gás.",img:"photo-1548839140-29a749e1cf4d",fixed:4.9},
+]},
+];
+const SIZES=[{n:"Pequena",d:"4 pedaços · 25 cm"},{n:"Média",d:"6 pedaços · 30 cm"},{n:"Grande",d:"8 pedaços · 35 cm"}];
+const EXTRAS=[{n:"Queijo extra",p:8},{n:"Bacon extra",p:9},{n:"Catupiry extra",p:8},{n:"Azeitona",p:4}];
+const money=v=>v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+const isPromoDay=()=>{const d=new Date().getDay();return d===1||d===4};
+const priceOf=(it,size)=> it.fixed?it.fixed:(it.promo&&size===2&&isPromoDay()?PROMO_PRICE:it.prices[size]);
+
+/* status aberto/fechado */
+(function(){const h=new Date().getHours(),open=h>=18&&h<23;
+ document.getElementById("dot").className="dot"+(open?"":" off");
+ document.getElementById("statusTxt").textContent=open?"Aberto agora":"Fechado agora";
+ document.getElementById("statusSub").textContent=open?"18h às 23h · 40–60 min":"Abre às 18h · seg a dom";})();
+
+/* render menu */
+const menuEl=document.getElementById("menu"),catsEl=document.getElementById("cats");
+MENU.forEach((sec,i)=>{
+ const b=document.createElement("button");b.className="cat"+(i===0?" on":"");b.textContent=`${sec.icon} ${sec.title}`;
+ b.onclick=()=>document.getElementById("sec-"+sec.id).scrollIntoView({behavior:"smooth"});
+ catsEl.appendChild(b);
+ const s=document.createElement("section");s.className="sec";s.id="sec-"+sec.id;
+ s.innerHTML=`<h3>${sec.icon} ${sec.title}</h3><p class="sub">${sec.sub}</p><div class="grid"></div>`;
+ const g=s.querySelector(".grid");
+ sec.items.forEach(it=>{
+  const promoNow=it.promo&&isPromoDay();
+  const el=document.createElement("button");el.className="item";el.dataset.search=(it.name+" "+it.desc).toLowerCase();
+  el.innerHTML=`<img loading="lazy" src="${IMG(it.img)}" alt="Pizza ${it.name}">
+   <span class="item-b"><span class="badges">
+     ${it.badge?`<span class="badge">${it.badge}</span>`:""}
+     ${promoNow?`<span class="badge">🔥 Hoje R$ 39,90 na Grande</span>`:""}
+     ${it.veg?`<span class="badge veg">Vegetariana</span>`:""}
+     ${it.hot?`<span class="badge hot">🌶 Picante</span>`:""}
+   </span><h4>${it.name}</h4><p>${it.desc}</p>
+   <span class="item-f"><span><span class="from">${it.fixed?"":"a partir de"}</span><span class="price-i">${money(it.fixed||it.prices[0])}</span></span><span class="plus">+</span></span></span>`;
+  el.onclick=()=>openItem(it,sec.id);
+  g.appendChild(el);
+ });
+ menuEl.appendChild(s);
+});
+/* scroll spy */
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){
+ const i=MENU.findIndex(m=>"sec-"+m.id===e.target.id);
+ [...catsEl.children].forEach((c,j)=>c.classList.toggle("on",i===j));}}),{rootMargin:"-40% 0px -55%"});
+MENU.forEach(m=>spy.observe(document.getElementById("sec-"+m.id)));
+/* busca */
+document.getElementById("search").addEventListener("input",e=>{
+ const q=e.target.value.trim().toLowerCase();let any=false;
+ document.querySelectorAll(".item").forEach(el=>{const show=!q||el.dataset.search.includes(q);el.style.display=show?"":"none";if(show)any=true});
+ document.querySelectorAll(".sec").forEach(s=>{s.style.display=[...s.querySelectorAll(".item")].some(i=>i.style.display!=="none")?"":"none"});
+ document.getElementById("empty").style.display=any?"none":"block";
+});
+
+/* detalhe */
+let cur=null,curSize=2,curCrust="Catupiry",curExtras=new Set(),curQty=1;
+const $=id=>document.getElementById(id);
+function openItem(it,secId){
+ cur={...it,secId};curSize=it.fixed?0:2;curCrust="Catupiry";curExtras=new Set();curQty=1;
+ $("dImg").src=IMG(it.img);$("dImg").alt="Pizza "+it.name;
+ $("dName").textContent=it.name;$("dDesc").textContent=it.desc;$("dObs").value="";
+ $("dSizes").innerHTML=it.fixed?"":`<div class="opt-t">Tamanho</div><div class="opts cols">${SIZES.map((s,i)=>
+   `<button class="opt ${i===curSize?"on":""}" data-size="${i}">${s.n}<small>${s.d}</small><small>${money(priceOf(it,i))}${it.promo&&i===2&&isPromoDay()?" 🔥":""}</small></button>`).join("")}</div>`;
+ const isSweet=secId==="doces";
+ $("dCrust").innerHTML=(it.fixed||isSweet)?"":`<div class="opt-t">Borda <small>grátis nas salgadas</small></div><div class="opts cols">
+   ${["Catupiry","Cheddar","Sem borda"].map(c=>`<button class="opt ${c===curCrust?"on":""}" data-crust="${c}">${c}<small>${c==="Sem borda"?"":"grátis"}</small></button>`).join("")}</div>`;
+ $("dExtras").innerHTML=it.fixed?"<p style='color:var(--mut);font-size:14px'>Sem extras para bebidas.</p>":
+   EXTRAS.map((x,i)=>`<button class="opt" data-extra="${i}">+ ${x.n}<small>${money(x.p)}</small></button>`).join("");
+ document.querySelectorAll("[data-size]").forEach(b=>b.onclick=()=>{curSize=+b.dataset.size;
+   document.querySelectorAll("[data-size]").forEach(x=>x.classList.toggle("on",x===b));updAdd()});
+ document.querySelectorAll("[data-crust]").forEach(b=>b.onclick=()=>{curCrust=b.dataset.crust;
+   document.querySelectorAll("[data-crust]").forEach(x=>x.classList.toggle("on",x===b))});
+ document.querySelectorAll("[data-extra]").forEach(b=>b.onclick=()=>{const i=+b.dataset.extra;
+   curExtras.has(i)?curExtras.delete(i):curExtras.add(i);b.classList.toggle("on");updAdd()});
+ updAdd();$("itemOverlay").classList.add("open");document.body.style.overflow="hidden";
+}
+function unitPrice(){return priceOf(cur,curSize)+[...curExtras].reduce((s,i)=>s+EXTRAS[i].p,0)}
+function updAdd(){$("qVal").textContent=curQty;$("addBtn").textContent=`Adicionar · ${money(unitPrice()*curQty)}`}
+$("qMinus").onclick=()=>{curQty=Math.max(1,curQty-1);updAdd()};
+$("qPlus").onclick=()=>{curQty=Math.min(20,curQty+1);updAdd()};
+
+/* carrinho */
+let cart=JSON.parse(localStorage.getItem("konoha-cart")||"[]"),mode="entrega";
+function saveCart(){localStorage.setItem("konoha-cart",JSON.stringify(cart));renderCart()}
+$("addBtn").onclick=()=>{
+ const key=[cur.id,curSize,curCrust,[...curExtras].sort().join(","),$("dObs").value.trim()].join("|");
+ const found=cart.find(c=>c.key===key);
+ const entry={key,id:cur.id,name:cur.name,img:cur.img,size:cur.fixed?null:SIZES[curSize].n,
+   crust:cur.fixed||cur.secId==="doces"?null:curCrust,
+   extras:[...curExtras].map(i=>EXTRAS[i].n),obs:$("dObs").value.trim(),unit:unitPrice(),qty:curQty};
+ found?found.qty+=curQty:cart.push(entry);
+ saveCart();closeAll();toast(`✅ ${cur.name} no pedido`);
+};
+function cartTotals(){const sub=cart.reduce((s,c)=>s+c.unit*c.qty,0);
+ const fee=mode==="entrega"&&sub>0?FEE:0;return{sub,fee,total:sub+fee,n:cart.reduce((s,c)=>s+c.qty,0)}}
+function renderCart(){
+ const t=cartTotals();
+ $("cartbar").classList.toggle("show",t.n>0);
+ $("cartN").textContent=t.n;$("cartTot").textContent=money(t.total);
+ $("cartItems").innerHTML=cart.length?cart.map((c,i)=>`
+  <div class="cart-item"><img src="${IMG(c.img)}" alt="">
+   <div><h5>${c.name}</h5><small>${[c.size,c.crust?"Borda "+c.crust:null,...c.extras,c.obs?"Obs: "+c.obs:null].filter(Boolean).join(" · ")}</small>
+   <span class="mini-qty"><button data-dec="${i}">−</button><b>${c.qty}</b><button data-inc="${i}">+</button></span></div>
+   <div class="right"><b>${money(c.unit*c.qty)}</b></div></div>`).join("")
+  :"<p style='color:var(--mut);padding:16px 0'>Seu pedido está vazio. Bora escolher uma pizza? 🍕</p>";
+ document.querySelectorAll("[data-inc]").forEach(b=>b.onclick=()=>{cart[b.dataset.inc].qty++;saveCart()});
+ document.querySelectorAll("[data-dec]").forEach(b=>b.onclick=()=>{const c=cart[b.dataset.dec];c.qty--;if(c.qty<1)cart.splice(b.dataset.dec,1);saveCart()});
+ $("totals").innerHTML=`<div><span>Subtotal</span><span>${money(t.sub)}</span></div>
+  <div><span>${mode==="entrega"?"Taxa de entrega":"Retirada"}</span><span>${t.fee?money(t.fee):"Grátis"}</span></div>
+  <div class="grand"><span>Total</span><b>${money(t.total)}</b></div>`;
+}
+$("cartbar").onclick=()=>{renderCart();$("cartOverlay").classList.add("open");document.body.style.overflow="hidden"};
+document.querySelectorAll("#modeSeg button").forEach(b=>b.onclick=()=>{mode=b.dataset.mode;
+ document.querySelectorAll("#modeSeg button").forEach(x=>x.classList.toggle("on",x===b));
+ $("addrField").style.display=mode==="entrega"?"":"none";renderCart()});
+$("fPay").onchange=e=>$("changeField").style.display=e.target.value==="Dinheiro"?"":"none";
+$("waBtn").onclick=()=>{
+ const t=cartTotals(),name=$("fName").value.trim(),addr=$("fAddr").value.trim();
+ if(!cart.length)return toast("Adicione pelo menos um item 🍕");
+ if(t.sub<MIN)return toast(`Pedido mínimo de ${money(MIN)}`);
+ if(!name)return toast("Informe seu nome 🙂");
+ if(mode==="entrega"&&!addr)return toast("Informe o endereço de entrega 🛵");
+ const lines=cart.map(c=>`• ${c.qty}x ${c.name}${c.size?" ("+c.size+")":""}${c.crust?" · borda "+c.crust:""}${c.extras.length?" · +"+c.extras.join(", +"):""}${c.obs?"\n   Obs: "+c.obs:""} — ${money(c.unit*c.qty)}`);
+ const msg=[`🍕 *Pedido — Pizzaria Konoha*`,"",...lines,"",
+  `Subtotal: ${money(t.sub)}`,
+  mode==="entrega"?`Entrega: ${money(t.fee)}`:"Retirada no local (grátis)",
+  `*Total: ${money(t.total)}*`,"",
+  `Nome: ${name}`,
+  mode==="entrega"?`Endereço: ${addr}`:"Vou retirar no local",
+  `Pagamento: ${$("fPay").value}${$("fPay").value==="Dinheiro"&&$("fChange").value?` (troco para R$ ${$("fChange").value})`:""}`,
+  "","Pode confirmar meu pedido, por favor? 🙏"].join("\n");
+ window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,"_blank");
+};
+function closeAll(){document.querySelectorAll(".overlay").forEach(o=>o.classList.remove("open"));document.body.style.overflow=""}
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=closeAll);
+document.querySelectorAll(".overlay").forEach(o=>o.addEventListener("click",e=>{if(e.target===o)closeAll()}));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeAll()});
+let toastT;function toast(m){const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove("show"),2600)}
+renderCart();
+</script>
+</body>
+</html>
